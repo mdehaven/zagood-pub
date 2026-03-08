@@ -1,0 +1,53 @@
+---
+title: Cover Letter — Senior Engineer at TechCorp
+author: Jane Smith
+date: "2026-03-08"
+theme: classic
+page:
+  size: letter
+  margins: 1in
+---
+
+::: contact
+Jane Smith | jane.smith@email.com | (555) 987-6543 | San Francisco, CA
+:::
+
+---
+
+{{date}}
+
+Hiring Manager\
+TechCorp Engineering\
+100 Innovation Drive\
+San Francisco, CA 94105
+
+Dear Hiring Manager,
+
+I'm writing to express my strong interest in the **Senior Software Engineer**
+position at TechCorp. With 8 years of experience building scalable distributed
+systems and a deep passion for developer experience, I believe I'd be an
+excellent fit for your platform engineering team.
+
+At Acme Corp, I led the migration of our monolithic API to a microservices
+architecture, reducing p99 latency by 60% while maintaining 99.99% uptime
+during the transition. This required close collaboration with product,
+infrastructure, and QA teams — exactly the kind of cross-functional work
+I understand is central to TechCorp's engineering culture.
+
+What excites me most about TechCorp is your commitment to open-source
+tooling and your recent work on developer productivity infrastructure.
+I've been a contributor to several open-source projects, including the
+design system at Globex that's now used by 200+ developers. I'd love
+to bring that same energy to TechCorp's platform team.
+
+I'm particularly drawn to the challenges described in your recent
+engineering blog post about scaling real-time data pipelines. At Acme,
+I designed an event pipeline processing 2M+ events daily, and I'd welcome
+the opportunity to tackle similar problems at TechCorp's scale.
+
+Thank you for your consideration. I'd welcome the opportunity to discuss
+how my experience aligns with your team's needs.
+
+Sincerely,
+
+**Jane Smith**

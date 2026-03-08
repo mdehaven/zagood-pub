@@ -1,0 +1,73 @@
+---
+title: Full Feature Test
+author: Test Author
+date: "2026-03-08"
+theme: modern
+page:
+  size: letter
+  margins: 0.75in
+header:
+  left: "{{author}}"
+  right: "{{page}}"
+footer:
+  center: "Page {{page}} of {{pages}}"
+---
+
+# {{title}}
+
+::: contact
+Test Author | test@example.com | (555) 000-1234
+:::
+
+## Section One
+
+This has **bold**, *italic*, ~~strikethrough~~, and `inline code`.
+
+Here is a [link](https://example.com) and an image:
+
+![Alt text](image.png)
+
+This has a footnote[^1].
+
+This is [styled text]{.highlight} in a sentence.
+
+---
+
+## Section Two
+
+::: columns(2)
+
+Left column content.
+
+|||
+
+Right column content.
+
+:::
+
+::: note
+This is a callout note.
+:::
+
+| Name  | Value |
+|-------|------:|
+| Alpha | 100   |
+| Beta  | 200   |
+
+> This is a blockquote
+> spanning two lines.
+
+1. First ordered
+2. Second ordered
+
+```javascript
+const x = 42;
+```
+
+===
+
+## Page Two
+
+Content after page break.
+
+[^1]: This is the footnote text.

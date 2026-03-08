@@ -1,0 +1,70 @@
+---
+title: Jane Smith — Senior Software Engineer
+author: Jane Smith
+theme: modern
+page:
+  size: letter
+  margins: 0.7in
+---
+
+# Jane Smith
+
+::: contact
+Jane Smith | jane.smith@email.com | (555) 987-6543 | [linkedin.com/in/janesmith](https://linkedin.com/in/janesmith) | San Francisco, CA
+:::
+
+## Summary
+
+Senior software engineer with 8+ years of experience building scalable web
+applications and distributed systems. Passionate about clean architecture,
+developer experience, and mentoring junior engineers.
+
+## Experience
+
+::: section.experience
+
+### Senior Software Engineer — Acme Corp
+*Jan 2022 – Present | San Francisco, CA*
+
+- Led migration of monolithic API to microservices, reducing p99 latency by 60%
+- Designed and implemented real-time event pipeline processing 2M+ events/day
+- Mentored team of 4 junior engineers through structured code review program
+- Introduced automated performance testing in CI, catching 12 regressions pre-release
+
+### Software Engineer — Globex Industries
+*Mar 2019 – Dec 2021 | Remote*
+
+- Built customer-facing dashboard serving 50k+ daily active users
+- Implemented OAuth 2.0 + RBAC authorization system across 3 product lines
+- Reduced Docker image sizes by 70% through multi-stage build optimization
+- Contributed to open-source design system used by 200+ internal developers
+
+### Junior Developer — StartupCo
+*Jun 2016 – Feb 2019 | Austin, TX*
+
+- Developed REST APIs in Node.js serving mobile and web clients
+- Built automated testing framework that increased code coverage from 40% to 85%
+- Participated in on-call rotation, resolving production incidents with <15min MTTR
+
+:::
+
+## Skills
+
+::: columns(2)
+
+**Languages**: TypeScript, Python, Go, SQL\
+**Frameworks**: React, Next.js, FastAPI, Express\
+**Infrastructure**: AWS, Kubernetes, Terraform
+
+|||
+
+**Databases**: PostgreSQL, Redis, DynamoDB\
+**Tools**: Docker, GitHub Actions, Datadog\
+**Practices**: TDD, CI/CD, Agile/Scrum
+
+:::
+
+## Education
+
+### B.S. Computer Science — University of Texas at Austin
+*Graduated May 2016 | GPA: 3.7*

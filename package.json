@@ -1,0 +1,16 @@
+{
+  "name": "zagood-pub",
+  "version": "0.0.0",
+  "private": true,
+  "description": "ZagMark markup language and ZagPub publishing system",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces --if-present",
+    "clean": "npm run clean --workspaces --if-present"
+  },
+  "author": "Zagood",
+  "license": "MIT"
+}

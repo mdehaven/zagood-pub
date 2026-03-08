@@ -1,0 +1,36 @@
+{
+  "name": "@zagmark/themes",
+  "version": "0.1.0",
+  "description": "Bundled CSS themes for ZagMark documents",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./classic.css": "./src/classic.css",
+    "./modern.css": "./src/modern.css",
+    "./minimal.css": "./src/minimal.css"
+  },
+  "scripts": {
+    "build": "tsup",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  },
+  "files": [
+    "dist",
+    "src/*.css"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zagood/zagood-pub",
+    "directory": "packages/zagmark-themes"
+  }
+}

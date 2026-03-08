@@ -1,0 +1,99 @@
+---
+title: The Case for Markup-Driven Publishing
+author: Zagood Engineering
+date: "2026-03-08"
+theme: classic
+page:
+  size: a4
+  margins: 1in
+header:
+  left: "{{title}}"
+  right: "{{page}}"
+footer:
+  center: "Page {{page}} of {{pages}}"
+---
+
+# The Case for Markup-Driven Publishing
+
+*By {{author}} — {{date}}*
+
+## Introduction
+
+The gap between **authoring** and **publishing** has persisted for decades.
+Writers face a choice: use simple tools like Markdown and lose control over
+layout, or use complex tools like LaTeX and lose their sanity. ZagMark
+aims to bridge that gap[^1].
+
+## The Problem
+
+Markdown excels at structured content but has no concept of pages. It can't
+express page breaks, running headers, multi-column layouts, or print margins.
+These aren't edge cases — they're fundamental to any document destined for
+print or PDF distribution.
+
+::: note
+Over 70% of professional documents are still distributed as PDFs, making
+print-quality output a necessity, not a luxury.
+:::
+
+## How ZagMark Solves It
+
+ZagMark extends Markdown's familiar syntax with [publishing-aware constructs]{.highlight}
+while staying true to its plain-text philosophy.
+
+### Key Additions
+
+1. **Page breaks** with `===` — simple, explicit control
+2. **Block directives** with `:::` — sections, columns, contacts, figures
+3. **Inline classes** with `[text]{.class}` — CSS-powered styling
+4. **Variables** with `{{name}}` — dynamic content from frontmatter
+5. **Print-aware CSS** — `@page` rules generated from YAML frontmatter
+
+### Architecture
+
+::: columns(2)
+
+**Input Pipeline**
+
+The ZagMark parser reads `.zm` files and produces a typed AST. The AST is
+then compiled to semantic HTML with `zm-` prefixed CSS classes.
+
+|||
+
+**Output Pipeline**
+
+The HTML can be styled with bundled themes or custom CSS. Puppeteer renders
+the final output as pixel-perfect PDF or live browser preview.
+
+:::
+
+## Example: A Table
+
+| Feature | Markdown | LaTeX | ZagMark |
+|---------|:--------:|:-----:|:-------:|
+| Easy syntax | Yes | No | Yes |
+| Page breaks | No | Yes | Yes |
+| CSS themes | No | No | Yes |
+| PDF output | No | Yes | Yes |
+
+## Code Support
+
+ZagMark supports fenced code blocks with syntax highlighting:
+
+```typescript
+import { parse, compileHtml } from "@zagmark/core";
+
+const doc = parse(source);
+const html = compileHtml(doc, { standalone: true });
+```
+
+## Conclusion
+
+The best markup language is one you forget you're using. ZagMark keeps the
+simplicity of Markdown for everyday writing while adding just enough structure
+for professional publishing. No compilation toolchains, no arcane commands —
+just text in, beautiful documents out.
+
+---
+
+[^1]: See the full specification at `SPECIFICATION.md` in the ZagMark repository.

@@ -1,0 +1,45 @@
+{
+  "name": "@zagpub/renderer",
+  "version": "0.1.0",
+  "description": "Puppeteer-based PDF rendering engine for ZagMark documents",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@zagmark/core": "*",
+    "@zagmark/themes": "*",
+    "puppeteer": "^24.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "tsup": "^8.4.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zagood/zagood-pub",
+    "directory": "packages/zagpub-renderer"
+  },
+  "keywords": [
+    "zagpub",
+    "pdf",
+    "puppeteer",
+    "renderer",
+    "publishing"
+  ]
+}

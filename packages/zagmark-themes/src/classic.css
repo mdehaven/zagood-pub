@@ -1,0 +1,241 @@
+/* ZagMark Theme: Classic
+ * Traditional serif typography, clean lines, understated elegance.
+ * Ideal for formal documents, cover letters, and academic articles.
+ */
+
+.zm-document {
+  font-family: "Georgia", "Times New Roman", "Times", serif;
+  font-size: 11pt;
+  line-height: 1.65;
+  color: #1a1a1a;
+}
+
+/* ─── Headings ────────────────────────────────────────────── */
+
+.zm-h1 {
+  font-size: 22pt;
+  font-weight: 700;
+  margin: 0 0 0.4em 0;
+  padding-bottom: 0.2em;
+  border-bottom: 2px solid #333;
+  letter-spacing: 0.02em;
+}
+
+.zm-h2 {
+  font-size: 14pt;
+  font-weight: 700;
+  margin: 1.2em 0 0.4em 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #333;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 0.15em;
+}
+
+.zm-h3 {
+  font-size: 12pt;
+  font-weight: 700;
+  margin: 1em 0 0.3em 0;
+  color: #333;
+}
+
+.zm-h4, .zm-h5, .zm-h6 {
+  font-size: 11pt;
+  font-weight: 700;
+  margin: 0.8em 0 0.3em 0;
+  color: #444;
+}
+
+/* ─── Contact bar ─────────────────────────────────────────── */
+
+.zm-contact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4em;
+  margin: 0.3em 0 1em 0;
+  font-size: 10pt;
+  color: #444;
+}
+
+.zm-contact-item {
+  white-space: nowrap;
+}
+
+.zm-contact a {
+  color: #444;
+  text-decoration: none;
+}
+
+.zm-sep {
+  color: #999;
+  margin: 0 0.15em;
+}
+
+/* ─── Columns ─────────────────────────────────────────────── */
+
+.zm-columns {
+  display: flex;
+  gap: 1.5em;
+}
+
+.zm-col {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ─── Sections ────────────────────────────────────────────── */
+
+.zm-section {
+  margin-bottom: 0.6em;
+}
+
+/* ─── Lists ───────────────────────────────────────────────── */
+
+.zm-list {
+  margin: 0.3em 0;
+  padding-left: 1.5em;
+}
+
+.zm-list li {
+  margin-bottom: 0.15em;
+}
+
+.zm-list p {
+  margin: 0;
+}
+
+/* ─── Tables ──────────────────────────────────────────────── */
+
+.zm-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+  font-size: 10pt;
+}
+
+.zm-table th,
+.zm-table td {
+  padding: 0.4em 0.6em;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.zm-table th {
+  font-weight: 700;
+  border-bottom: 2px solid #333;
+}
+
+/* ─── Code ────────────────────────────────────────────────── */
+
+.zm-codeblock {
+  background: #f5f5f0;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  padding: 0.8em 1em;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 9.5pt;
+  overflow-x: auto;
+  margin: 1em 0;
+}
+
+code {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.9em;
+  background: #f5f5f0;
+  padding: 0.1em 0.3em;
+  border-radius: 2px;
+}
+
+/* ─── Blockquote ──────────────────────────────────────────── */
+
+.zm-blockquote {
+  border-left: 3px solid #999;
+  margin: 1em 0;
+  padding: 0.4em 1em;
+  color: #555;
+  font-style: italic;
+}
+
+/* ─── Note / Callout ──────────────────────────────────────── */
+
+.zm-note {
+  background: #faf8f0;
+  border: 1px solid #e0ddd0;
+  border-left: 4px solid #b0a080;
+  padding: 0.6em 1em;
+  margin: 1em 0;
+  border-radius: 2px;
+}
+
+/* ─── Figure ──────────────────────────────────────────────── */
+
+.zm-figure {
+  margin: 1.2em 0;
+  text-align: center;
+}
+
+.zm-figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+.zm-figure figcaption {
+  font-size: 9.5pt;
+  color: #666;
+  font-style: italic;
+  margin-top: 0.4em;
+}
+
+/* ─── Footnotes ───────────────────────────────────────────── */
+
+.zm-footnotes {
+  font-size: 9pt;
+  color: #555;
+  margin-top: 2em;
+}
+
+.zm-fn-ref {
+  color: #666;
+  text-decoration: none;
+}
+
+.zm-fn-back {
+  text-decoration: none;
+  color: #999;
+}
+
+/* ─── Divider ─────────────────────────────────────────────── */
+
+.zm-divider {
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 1.2em 0;
+}
+
+/* ─── Paragraphs ──────────────────────────────────────────── */
+
+p {
+  margin: 0 0 0.5em 0;
+}
+
+/* ─── Links ───────────────────────────────────────────────── */
+
+a {
+  color: #2a5a8a;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ─── Page break ──────────────────────────────────────────── */
+
+.zm-pagebreak {
+  page-break-after: always;
+  break-after: page;
+  height: 0;
+  margin: 0;
+  padding: 0;
+}
